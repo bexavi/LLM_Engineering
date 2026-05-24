@@ -1,0 +1,38 @@
+[
+  {
+    "deal": {
+      "product_description": "The Samsung Galaxy Watch Ultra is a premium 47mm LTE Titanium smartwatch designed for both style and functionality. It features a circular display made with durable materials suitable for outdoor activities, providing GPS tracking, health monitoring, and custom apps for various needs. The robust design integrates a range of smart features including notifications, music control, and heart rate tracking, making it an ideal companion for fitness enthusiasts and tech-savvy users alike.",
+      "price": 350.0,
+      "url": "https://www.dealnews.com/Samsung-Galaxy-Watch-Ultra-47-mm-LTE-Titanium-Smartwatch-up-to-350-off-w-Trade-in-free-shipping/21663266.html?iref=rss-c142"
+    },
+    "estimate": 773.8138460593241,
+    "discount": 423.8138460593241
+  },
+  {
+    "deal": {
+      "product_description": "The Refurbished Unlocked Apple iPhone 14 Pro Max offers an impressive 256GB storage and a huge display, perfect for both media consumption and productivity. Enjoy advanced camera technology for stunning photos. This model is designed to provide a seamless user experience with 5G capabilities for faster downloads and streaming. Refurbished to high standards, it comes in various colors and can support all the latest apps from the App Store, accommodating any Apple enthusiast's needs.",
+      "price": 705.0,
+      "url": "https://www.dealnews.com/products/Apple/Unlocked-Apple-iPhone-14-Pro-Max-256-GB-Smartphone/462808.html?iref=rss-c142"
+    },
+    "estimate": 930.8824204895075,
+    "discount": 225.88242048950747
+  },
+  {
+    "deal": {
+      "product_description": "Acer Aspire Go 15.6\" AMD Ryzen 7 7730U laptop with 16GB RAM and a 512GB SSD provides a 1920x1080 display and Windows 11 Home for a balanced combination of performance and storage. The Ryzen 7 7730U delivers multi-core responsiveness for content creation and multitasking, while the 16GB memory supports smooth multitasking and the 512GB SSD ensures fast boot and app load times. This listing highlights the model AG15-42P-R917 and targets users seeking a capable everyday to power-user laptop.",
+      "price": 450.0,
+      "url": "https://www.dealnews.com/products/Acer/Acer-Aspire-Go-15-6-AMD-Ryzen-7730-U-Laptop-w-512-GB-SSD/497902.html?iref=rss-c39"
+    },
+    "estimate": 696.582177734375,
+    "discount": 246.58217773437502
+  },
+  {
+    "deal": {
+      "product_description": "Refurbished Samsung Galaxy Z Fold6 1TB unlocked smartphone offering a large foldable internal display and a secondary outer screen for phone-mode usage. This high-capacity 1TB model provides extensive storage for apps, photos, and media, and includes flagship-level cameras, multitasking features optimized for the foldable form factor, and compatibility with 5G networks. The unit is refurbished and sold unlocked so it can be used with multiple carriers.",
+      "price": 621.0,
+      "url": "https://www.dealnews.com/Refurb-Unlocked-Samsung-Galaxy-Z-Fold6-1-TB-Phone-for-621-free-shipping/21820589.html?iref=rss-c142"
+    },
+    "estimate": 1521.8395965576171,
+    "discount": 900.8395965576171
+  }
+]
